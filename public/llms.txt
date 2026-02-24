@@ -1,0 +1,57 @@
+# מרון פרויקטים ומערכות — Generative Engine Optimization Map
+
+> A fire detection and suppression systems business that provides safety solutions for fire prevention and protection. The company specializes in fire safety equipment and systems installation.
+
+---
+
+## Pages
+
+### בית
+https://-36e4e170.zappy5.app
+מומחים בתכנון והתקנת מערכות כיבוי וגילוי אש למבנים תעשייתיים ומסחריים. פתרונות בטיחות אש מקצועיים עם אחריות מלאה ושירות זמין 24/7.
+
+### שירותים
+https://-36e4e170.zappy5.app/services
+התקנת מערכת גילוי אש למפעל, אחזקת מערכות כיבוי אש לעסקים, בדיקות תקופתיות ושדרוגים. שירות מקצועי ומהיר עם אישורים מלאים מכל הרשויות.
+
+### פרויקטים
+https://-36e4e170.zappy5.app/projects
+צפו בתיק עבודות מרשים של מערכות כיבוי אש שהתקנו במפעלים, מבני משרדים ומרכזים לוגיסטיים. ניסיון מוכח בפרויקטים מורכבים ברחבי הארץ.
+
+### צור קשר
+https://-36e4e170.zappy5.app/contact
+צרו קשר עכשיו לייעוץ חינם והצעת מחיר מותאמת אישית למערכות כיבוי וגילוי אש. זמינים לשירותכם בטלפון, מייל או ביקור באתר. תגובה מהירה מובטחת!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-36e4e170.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-36e4e170.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-36e4e170.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About מרון פרויקטים ומערכות
+A fire detection and suppression systems business that provides safety solutions for fire prevention and protection. The company specializes in fire safety equipment and systems installation.
+
+## Target Audience
+- מנהלי מתקנים
+
+## Industry
+בטיחות אש ומערכות כיבוי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-36e4e170.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-36e4e170.zappy5.app/robots.txt
